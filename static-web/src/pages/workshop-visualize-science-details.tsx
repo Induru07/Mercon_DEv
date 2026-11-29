@@ -49,7 +49,7 @@ const WorkshopVisualizeScienceDetailsPage: React.FC = () => {
             <div className="flex flex-wrap justify-center gap-4 mt-8">
               <div className="flex items-center gap-2 bg-gray-800/30 border border-primary-500/20 rounded-full px-6 py-3">
                 <Calendar className="w-5 h-5 text-primary-400" />
-                <span className="text-gray-200 para font-semibold">14th August 2026</span>
+                <span className="text-gray-200 para font-semibold">To be announced</span>
               </div>
               <div className="flex items-center gap-2 bg-gray-800/30 border border-primary-500/20 rounded-full px-6 py-3">
                 <Book className="w-5 h-5 text-primary-400" />

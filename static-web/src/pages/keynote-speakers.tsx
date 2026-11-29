@@ -127,12 +127,24 @@ const KeynoteSpeakersPage = () => {
           <div className="text-center my-16">
             <SectionHeader headerText="Keynote Speakers" textClass="text-white" />
             <p className="text-gray-400 text-lg max-w-4xl para mx-auto mt-4">
-              We are honored to host distinguished experts who are shaping the future of technology and engineering.
+              IEEE MERCon 2027 will feature three keynote speakers. Details will be updated soon.
             </p>
           </div>
 
-          {/* Speakers */}
-          <div className="flex flex-col gap-24">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {[1, 2, 3].map((number) => (
+              <div
+                key={number}
+                className="rounded-2xl border border-primary-500/20 bg-gray-800/30 p-8 text-center backdrop-blur-sm"
+              >
+                <h3 className="text-xl font-bold text-white">Keynote {number}</h3>
+                <p className="mt-3 text-gray-400">Details will be updated soon.</p>
+              </div>
+            ))}
+          </div>
+
+          {/* Previous speakers are kept in the source but hidden until the new lineup is ready. */}
+          <div className="hidden flex-col gap-24">
             {speakersData.map((speaker, idx) => {
               const isEven = idx % 2 === 0;
 
@@ -216,6 +228,6 @@ const KeynoteSpeakersPage = () => {
 export default KeynoteSpeakersPage;
 
 export const Head = createPageHead({
-  title: "Keynote Speakers - IEEE MERCon 2026",
-  description: "IEEE MERCon 2026 keynote speakers and speaker profiles.",
+  title: "Keynote Speakers - IEEE MERCon 2027",
+  description: "The three keynote speakers for IEEE MERCon 2027 will be announced soon.",
 });

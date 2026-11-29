@@ -126,13 +126,12 @@ const WorkshopsPage = () => {
           <div className="text-center my-16">
             <SectionHeader headerText="Workshops" textClass="text-white" />
             <p className="text-gray-400 text-lg max-w-4xl para mx-auto mt-4">
-              Join our hands-on workshops led by industry experts. Enhance your skills through practical learning
-              experiences and interactive sessions.
+              The IEEE MERCon 2027 workshop plan will be updated soon. Please check back for the new lineup.
             </p>
           </div>
 
-          {/* Workshops */}
-          <div className="flex flex-col gap-24">
+          {/* Previous workshops are kept in the source but hidden until the new lineup is ready. */}
+          <div className="hidden flex-col gap-24">
             {[...workshopsData].reverse().map((workshop, idx) => {
               const isEven = idx % 2 === 0;
 
@@ -251,6 +250,6 @@ const WorkshopsPage = () => {
 export default WorkshopsPage;
 
 export const Head = createPageHead({
-  title: "Workshops - IEEE MERCon 2026",
-  description: "IEEE MERCon 2026 workshops and hands-on sessions led by experts.",
+  title: "Workshops - IEEE MERCon 2027",
+  description: "The IEEE MERCon 2027 workshop plan will be updated soon.",
 });

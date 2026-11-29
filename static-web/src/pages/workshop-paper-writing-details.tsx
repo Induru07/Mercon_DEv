@@ -46,7 +46,7 @@ const WorkshopPaperWritingDetailsPage: React.FC = () => {
             <div className="flex flex-wrap justify-center gap-4 mt-8">
               <div className="flex items-center gap-2 bg-gray-800/30 border border-primary-500/20 rounded-full px-6 py-3">
                 <Calendar className="w-5 h-5 text-primary-400" />
-                <span className="text-gray-200 para font-semibold">30th March 2026</span>
+                <span className="text-gray-200 para font-semibold">To be announced</span>
               </div>
               <div className="flex items-center gap-2 bg-gray-800/30 border border-primary-500/20 rounded-full px-6 py-3">
                 <Book className="w-5 h-5 text-primary-400" />
@@ -87,7 +87,7 @@ const WorkshopPaperWritingDetailsPage: React.FC = () => {
                 <div className="flex flex-wrap items-center gap-4">
                   <div className="flex items-center gap-2 text-gray-200">
                     <Calendar className="w-5 h-5 text-primary-400" />
-                    <p className="para font-semibold text-white">30th March 2026</p>
+                    <p className="para font-semibold text-white">To be announced</p>
                   </div>
                   <p className="para text-sm text-gray-300">Time: 6.00 p.m</p>
                   <a
