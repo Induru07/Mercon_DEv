@@ -34,9 +34,6 @@ const OrganizerSection = () => {
   ];
 
   const financialSponsors = [
-    { image: <StaticImage src="../../images/logos/Dialog5GUltra-Vertical-Logo.png" alt="Dialog 5G Ultra" className="w-full h-full transition-all duration-500 opacity-90 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110" objectFit="contain" /> },
-    { image: <StaticImage src="../../images/logos/LTL-Holdings-Logo.svg" alt="LTL Holdings" className="w-full h-full transition-all duration-500 opacity-90 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110" objectFit="contain" /> },
-    { image: <StaticImage src="../../images/logos/Cinertia-Ceylon.png" alt="Cinertia-Ceylon" className="w-full h-full transition-all duration-500 opacity-90 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110" objectFit="contain" /> },
     { image: <StaticImage src="../../images/logos/IEEE-SL-Logo.png" alt="IEEE-SL-Logo" className="w-full h-full transition-all duration-500 opacity-90 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110" objectFit="contain" /> },
   ]
 
