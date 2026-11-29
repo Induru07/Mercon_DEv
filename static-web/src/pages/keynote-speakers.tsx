@@ -19,7 +19,7 @@ const speakersData: (Speaker & {
     university:
       "FortisBC Smart Energy Chair; Associate Director, Clean Energy Research Centre (CERC), University of British Columbia (UBC), Canada",
     talkTitle: "Life cycle thinking in Engineering Decisions and Public Policy - A Canadian Perspective.",
-    date: "13th August",
+    date: "To be announced",
     time: "11:00 am",
     venue: "TMLE Auditorium, University of Moratuwa",
     desc: [
@@ -42,14 +42,14 @@ const speakersData: (Speaker & {
     university:
       "Associate Professor (Reader) in Automotive Engineering, School of Engineering, University of Surrey, United Kingdom",
     talkTitle: "Beyond Vehicle Retrofit: An Integrated Ecosystem for Tuk Tuk Electrification",
-    date: "14th August 2026",
+    date: "To be announced",
     time: "11:30 AM",
     venue: "Civil Auditorium, University of Moratuwa",
     desc: [
       "Associate Prof. Guohong Tian is an Associate Professor (Reader) in Automotive Engineering at the School of Engineering, University of Surrey. His research focuses on advanced internal combustion engine technologies, alternative and sustainable fuels, battery thermal management, and vehicle electrification.",
       "Associate Prof. Tian has collaborated extensively with leading organisations including Jaguar Land Rover, Cummins, BP, Shell, JCB, and Continental, bridging fundamental research with industrial applications. He leads and contributes to numerous research and development projects funded by EPSRC, Innovate UK, the EU, the Royal Society, and industry partners. Currently, he is spearheading a major demonstration project in Colombo aimed at electrifying three-wheelers.",
       "He has published widely on topics such as alternative fuel combustion and injection, advanced engine diagnostics, free-piston engines and control optimisation, battery thermal management, and waste heat recovery. In addition to his research, Associate Prof. Tian serves as Associate Editor for Frontiers in Thermal Engineering and Energy Engineering, and as Guest Editor for several leading journals.",
-      "With extensive academic and industrial experience in sustainable and emerging automotive technologies, Associate Prof. Tian brings authoritative insights as a keynote speaker for MERCON 2026.",
+      "With extensive academic and industrial experience in sustainable and emerging automotive technologies, Associate Prof. Tian brings authoritative insights as a keynote speaker for IEEE MERCon 2026.",
     ],
     image: (
       <StaticImage
@@ -66,7 +66,7 @@ const speakersData: (Speaker & {
     university:
       "Professor, Queensland University of Technology, Brisbane, Australia",
     talkTitle: "Dynamic Operating Envelopes for Unbalanced Distribution Networks: Robustness, Fairness, and Open Challenges",
-    date: "14th August 2026",
+    date: "To be announced",
     time: "1:30 PM",
     venue: "Civil Auditorium, University of Moratuwa",
     abstract: "The rapid electrification of transport, buildings, and industry, together with increasing distributed energy resource (DER) penetration, is transforming electric distribution networks. Traditional static network limits are inadequate for managing the uncertainty and phase imbalance introduced by rooftop PV, battery storage, electric vehicles, and flexible loads, particularly in low-voltage feeders with predominantly single-phase connections. Dynamic Operating Envelopes (DOEs) offer a promising framework for adaptive, uncertainty-aware capacity allocation, but existing methods largely overlook unbalanced three-phase effects and equitable allocation across customers. This talk presents a robust DOE framework for unbalanced three-phase LV networks, computing uncertainty-aware envelopes using sensitivity-based robust optimisation under box uncertainty and integrating these into a chance-constrained scheduling framework for electric vehicle charging that accounts for stochastic departure times and battery degradation. Fairness in envelope allocation across customers is also addressed. The talk concludes by discussing open challenges in DOE deployment, including network modelling assumptions and computational scalability.",
@@ -216,6 +216,6 @@ const KeynoteSpeakersPage = () => {
 export default KeynoteSpeakersPage;
 
 export const Head = createPageHead({
-  title: "Keynote Speakers - MERCon 2026",
-  description: "MERCon 2026 keynote speakers and speaker profiles.",
+  title: "Keynote Speakers - IEEE MERCon 2026",
+  description: "IEEE MERCon 2026 keynote speakers and speaker profiles.",
 });

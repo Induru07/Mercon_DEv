@@ -197,7 +197,7 @@ const WorkshopOptimizationDetailsPage: React.FC = () => {
 export default WorkshopOptimizationDetailsPage;
 
 export const Head = createPageHead({
-  title: "Workshop Details - MERCon 2026",
+  title: "Workshop Details - IEEE MERCon 2026",
   description:
-    "Optimization for Complex Engineering Problems workshop details for MERCon 2026.",
+    "Optimization for Complex Engineering Problems workshop details for IEEE MERCon 2026.",
 });

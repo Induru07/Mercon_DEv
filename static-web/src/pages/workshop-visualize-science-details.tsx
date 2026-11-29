@@ -243,6 +243,6 @@ const WorkshopVisualizeScienceDetailsPage: React.FC = () => {
 export default WorkshopVisualizeScienceDetailsPage;
 
 export const Head = createPageHead({
-  title: "Visualize Your Science - MERCon 2026",
-  description: "Turning Research into Impactful Visual Narratives through Concepts, Literature, and Methodology workshop details for MERCon 2026.",
+  title: "Visualize Your Science - IEEE MERCon 2026",
+  description: "Turning Research into Impactful Visual Narratives through Concepts, Literature, and Methodology workshop details for IEEE MERCon 2026.",
 });

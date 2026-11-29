@@ -12,48 +12,40 @@ export const timelineEvents: TimelineEvent[] = [
   {
     id: 1,
     title: "Paper Submission Open",
-    date: "March 2026",
+    date: "1st February 2027",
   },
   {
     id: 2,
     title: "Paper Submission Deadline",
-    date: "20th April 2026",
+    date: "23rd April 2027",
   },
-  { id: 3, title: "Extended Paper Submission Deadline", date: "4th May 2026" },
   {
     id: 4,
-    title: "Notification of Acceptance (extended due to large number of submissions)",
-    date: "5th July 2026",
-  },
-  {
-    id: 5,
-    title: "Earlybird Registration Open",
-    date: "5th July 2026",
+    title: "Notification of Acceptance",
+    date: "21st June 2027",
   },
   {
     id: 6,
     title: "Camera Ready Paper Deadline",
     note: "Please see the EDAS submission page for paper-specific deadlines.",
-    date: "6th July 2026",
+    date: "5th July 2027",
   },
   {
     id: 7,
     title: "Earlybird Registration Deadline",
-    date: "15th July 2026",
+    date: "31st July 2027",
   },
   {
     id: 8,
     title: "Paper Registration Deadline",
-    date: "31st July 2026",
+    date: "7th August 2027",
   },
   {
     id: 9,
     title: "Conference Dates",
-    date: "August 13, 14th 2026",
+    date: "26th–27th August 2027",
   },
 ];
-
-const crossedOutEventTitles = new Set(["Paper Submission Deadline"]);
 
 const ImportantDatesPage: React.FC = () => {
   return (
@@ -82,7 +74,7 @@ const ImportantDatesPage: React.FC = () => {
             Important Dates
           </h1>
           <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto">
-            Mark your calendar with these key dates for MERCon 2026
+            Mark your calendar with these key dates for IEEE MERCon 2026
           </p>
         </div>
 
@@ -124,9 +116,7 @@ const ImportantDatesPage: React.FC = () => {
 
                       <div className="relative z-10">
                         <h3
-                          className={`text-xl md:text-2xl font-bold text-white mb-2 ${
-                            crossedOutEventTitles.has(event.title) ? "line-through decoration-red-400 decoration-2" : ""
-                          }`}
+                          className="text-xl md:text-2xl font-bold text-white mb-2"
                         >
                           {event.title}
                         </h3>
@@ -182,7 +172,7 @@ const ImportantDatesPage: React.FC = () => {
 export default ImportantDatesPage;
 
 export const Head = createPageHead({
-  title: "Important Dates - MERCon 2026",
+  title: "Important Dates - IEEE MERCon 2026",
   description:
-    "Key MERCon 2026 deadlines including submission, acceptance, camera-ready, registration, and conference dates.",
+    "Key IEEE MERCon 2026 deadlines including submission, acceptance, camera-ready, registration, and conference dates.",
 });

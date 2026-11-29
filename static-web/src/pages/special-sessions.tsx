@@ -7,6 +7,6 @@ export default function SpecialSessionsPage() {
 }
 
 export const Head = createPageHead({
-  title: "Special Sessions - MERCon 2026",
-  description: "MERCon 2026 special sessions and themed research tracks.",
+  title: "Special Sessions - IEEE MERCon 2026",
+  description: "IEEE MERCon 2026 special sessions and themed research tracks.",
 });

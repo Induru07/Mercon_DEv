@@ -216,7 +216,7 @@ const WorkshopPaperWritingDetailsPage: React.FC = () => {
 export default WorkshopPaperWritingDetailsPage;
 
 export const Head = createPageHead({
-  title: "Workshop Details - MERCon 2026",
+  title: "Workshop Details - IEEE MERCon 2026",
   description:
-    "Modern research paper writing workshop details for MERCon 2026, including online session information and topics covered.",
+    "Modern research paper writing workshop details for IEEE MERCon 2026, including online session information and topics covered.",
 });

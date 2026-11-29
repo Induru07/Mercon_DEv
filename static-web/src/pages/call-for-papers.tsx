@@ -21,7 +21,7 @@ const CallForPapersPage: React.FC = () => {
       />
       <div className="max-w-4xl mx-auto pt-20">
         {/* Header */}
-        <SectionHeader headerText="MERCon 2026 – Author Guidelines" />
+        <SectionHeader headerText="IEEE MERCon 2026 – Author Guidelines" />
 
         {/* Paper Submissions Section */}
         <div className="mt-12 bg-gradient-to-br from-purple-600/10 to-violet-600/5 backdrop-blur-sm border border-purple-500/20 rounded-2xl p-8">
@@ -34,7 +34,7 @@ const CallForPapersPage: React.FC = () => {
                 d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
               />
             </svg>
-            MERCon Paper Submissions
+            IEEE MERCon Paper Submissions
           </h3>
 
           <ul className="space-y-4 text-gray-300">
@@ -175,12 +175,12 @@ const CallForPapersPage: React.FC = () => {
             </svg>
             <div className="text-gray-300 space-y-3">
               <p>
-                MERCon strongly discourages changes and, in particular, withdrawals of papers once submitted and
+                IEEE MERCon strongly discourages changes and, in particular, withdrawals of papers once submitted and
                 included in the program. To avoid the likelihood of this, authors are strongly encouraged to get all
                 necessary company and/or government approvals prior to submitting the paper to the conference.
               </p>
               <p>
-                If under any circumstances it becomes necessary for the author(s) to withdraw or change a paper, MERCon
+                If under any circumstances it becomes necessary for the author(s) to withdraw or change a paper, IEEE MERCon
                 policy dictates.
               </p>
             </div>
@@ -227,7 +227,7 @@ const CallForPapersPage: React.FC = () => {
                 <b>
                   review papers, survey articles, literature summaries, tutorial-style manuscripts, or project reports
                 </b>{" "}
-                will not be accepted for MERCon.
+                will not be accepted for IEEE MERCon.
               </span>
             </li>
             <li className="flex items-start gap-3">
@@ -344,7 +344,7 @@ const CallForPapersPage: React.FC = () => {
 export default CallForPapersPage;
 
 export const Head = createPageHead({
-  title: "Call for Papers - MERCon 2026",
+  title: "Call for Papers - IEEE MERCon 2026",
   description:
-    "MERCon 2026 author guidelines, IEEE template requirements, double-blind submission rules, and camera-ready instructions.",
+    "IEEE MERCon 2026 author guidelines, IEEE template requirements, double-blind submission rules, and camera-ready instructions.",
 });

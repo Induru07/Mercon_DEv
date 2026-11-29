@@ -124,27 +124,27 @@ const IndexPage: React.FC<PageProps> = () => {
             <span className="inline-flex h-2.5 w-2.5 rounded-full bg-purple-400 animate-pulse" />
             Paper Registration Deadline:{" "}
             <span className="inline-flex items-baseline whitespace-nowrap">
-              31<sup className="relative -top-1 ml-0 text-[0.7em] leading-none">st</sup>
+              7<sup className="relative -top-1 ml-0 text-[0.7em] leading-none">th</sup>
             </span>{" "}
-            July 2027
+            August 2027
           </div>
 
           <div className="mb-10 pt-10">
             <StaticImage
               src="../images/logo2027.png"
-              alt="MERCon 2027 Logo"
+              alt="IEEE MERCon 2027 Logo"
               className="w-full max-w-64 md:max-w-[400px] lg:max-w-[600px] h-auto mx-auto"
             />
           </div>
 
           <h3 className="px-5 text-xl font-normal leading-relaxed max-w-3xl text-gray-200 mt-4 mb-12">
-            Moratuwa Engineering Research Conference 2027 (MERCon 2027) is the 13<sup>th</sup> international conference
+            Moratuwa Engineering Research Conference 2027 (IEEE MERCon 2027) is the 13<sup>th</sup> international conference
             organized by the Engineering Research Unit, University of Moratuwa.
           </h3>
 
           <div className="flex flex-col md:flex-row gap-6 justify-center items-center mb-12">
             <div className="px-6 py-4 bg-purple-500/10 border border-purple-500 rounded-4xl text-white font-semibold">
-              13<sup className="">th</sup> & 14<sup className="">th</sup> August 2027
+              26<sup className="">th</sup> & 27<sup className="">th</sup> August 2027
             </div>
 
             <div className="px-6 py-4 bg-purple-500/10 border border-purple-500 rounded-4xl text-white font-semibold">
@@ -206,7 +206,7 @@ const IndexPage: React.FC<PageProps> = () => {
 export default IndexPage;
 
 export const Head = createPageHead({
-  title: "MERCon 2027 - Home",
+  title: "IEEE MERCon 2027 - Home",
   description:
-    "MERCon 2027 is the 13th International Conference organized by the Engineering Research Unit, University of Moratuwa.",
+    "IEEE MERCon 2027 is the 13th International Conference organized by the Engineering Research Unit, University of Moratuwa.",
 });

@@ -27,7 +27,7 @@ const RegistrationPage = () => {
           <SectionHeader headerText="Registration" textClass="text-white" />
 
           <p className="para text-gray-200 text-lg max-w-4xl mx-auto leading-relaxed mt-6">
-            MERCon 2026 will be held at the University of Moratuwa physically and will facilitate foreign participants
+            IEEE MERCon 2027 will be held at the University of Moratuwa physically and will facilitate foreign participants
             via online platforms. The following fee categories will be charged to cover IEEE payments, paper management
             systems, online conference platforms, and meals and refreshments.
           </p>
@@ -40,21 +40,21 @@ const RegistrationPage = () => {
           <h3 className="text-2xl font-bold text-white mb-4">Registration Fees</h3>
 
           <p className="para text-gray-300 mb-6">
-            <strong>Registration fees are given below.</strong>
+            <strong>IEEE MERCon 2027 registration fees will be announced soon.</strong>
           </p>
 
-          <div className="overflow-x-auto rounded-lg border border-white/10 bg-white/5 backdrop-blur-md">
+          <div className="hidden overflow-x-auto rounded-lg border border-white/10 bg-white/5 backdrop-blur-md">
             <table className="w-full border-collapse para text-gray-200">
               <thead>
                 <tr className="bg-white/10 text-white">
                   <th className="py-4 px-6 text-left font-semibold border-r border-white/10 align-top">Category</th>
                   <th className="py-4 px-6 text-left font-semibold border-r border-white/10 align-top">
                     Early Bird Registration<br />
-                    <span className="text-sm font-normal text-gray-300">(5th July 2026 - 15th July 2026)</span>
+                    <span className="text-sm font-normal text-gray-300">(Dates to be announced)</span>
                   </th>
                   <th className="py-4 px-6 text-left font-semibold align-top">
                     Normal Registration<br />
-                    <span className="text-sm font-normal text-gray-300">(16th July 2026 - 31st July 2026)</span>
+                    <span className="text-sm font-normal text-gray-300">(Dates to be announced)</span>
                   </th>
                 </tr>
               </thead>
@@ -320,7 +320,7 @@ const RegistrationPage = () => {
 
           <div className="bg-white/5 backdrop-blur-md rounded-lg p-8 border border-white/10 text-center">
             <p className="para text-gray-300 mb-4 text-lg">
-              Payments are securely processed via the official MERCon Payment Gateway.
+              Payments are securely processed via the official IEEE MERCon Payment Gateway.
             </p>
             <p className="para text-primary-400 font-semibold text-lg">
               We accept <strong>Visa, Mastercard, and UnionPay</strong> cards.
@@ -370,6 +370,6 @@ const RegistrationPage = () => {
 export default RegistrationPage;
 
 export const Head = createPageHead({
-  title: "Registration - MERCon 2026",
-  description: "MERCon 2026 registration fees, payment details, and participant categories.",
+  title: "Registration - IEEE MERCon 2027",
+  description: "IEEE MERCon 2027 registration information, fees, payment details, and participant categories.",
 });

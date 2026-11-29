@@ -12,7 +12,7 @@ export function createPageHead({ title, description, noIndex = false }: PageHead
     <>
       <title>{title}</title>
       <meta name="description" content={description} />
-      <meta property="og:site_name" content="MERCon 2026" />
+      <meta property="og:site_name" content="IEEE MERCon 2026" />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:type" content="website" />

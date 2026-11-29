@@ -286,7 +286,7 @@ const ResearchFields: React.FC = () => (
     {/* CONTENT */}
     <div className="relative z-10">
       <h3 className="para text-base md:text-xl text-white text-center mb-12">
-        MERCon 2026 solicits research papers describing significant & innovative research contributions to following
+        IEEE MERCon 2026 solicits research papers describing significant & innovative research contributions to following
         areas of engineering. We will invite submissions on a wide range of research topics.
       </h3>
 

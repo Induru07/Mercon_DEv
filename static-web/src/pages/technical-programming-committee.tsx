@@ -1237,6 +1237,6 @@ const TechnicalProgrammingCommittee = () => {
 export default TechnicalProgrammingCommittee;
 
 export const Head = createPageHead({
-  title: "Technical Program Committee - MERCon 2026",
-  description: "MERCon 2026 technical program committee and track chairs.",
+  title: "Technical Program Committee - IEEE MERCon 2026",
+  description: "IEEE MERCon 2026 technical program committee and track chairs.",
 });

@@ -266,7 +266,7 @@ export default function CameraReadyPaperInstructionsPage() {
 }
 
 export const Head = createPageHead({
-  title: "Camera-Ready Paper Instructions - MERCon 2026",
+  title: "Camera-Ready Paper Instructions - IEEE MERCon 2026",
   description:
-    "Camera-ready paper submission instructions for MERCon 2026, including IEEE PDF eXpress validation and page limit requirements.",
+    "Camera-ready paper submission instructions for IEEE MERCon 2026, including IEEE PDF eXpress validation and page limit requirements.",
 });

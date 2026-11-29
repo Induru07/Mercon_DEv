@@ -23,7 +23,7 @@ const workshopsData: WorkshopDetails[] = [
       "Undergraduate and postgraduate students",
       "Early-career researchers, PhD candidates, academics, and industry researchers",
     ],
-    date: "30th march 2026",
+    date: "To be announced",
     banner: <StaticImage src="../images/workshop1.jpeg" alt="Modern Research Paper Writing" className="w-full h-full object-cover" />,
     color: "bg-purple-500/20",
     detailsLink: "/workshop-paper-writing-details",
@@ -33,12 +33,12 @@ const workshopsData: WorkshopDetails[] = [
   },
   {
     topic: "LiDAR360 Fast Track Workshop",
-    date: "31st July 2026",
+    date: "To be announced",
     banner: <StaticImage src="../images/workshop2.png" alt="LiDAR360 Fast Track Workshop" className="w-full h-full object-cover" />,
     color: "bg-violet-500/20",
     detailsLink: "/workshop-lidar360-details",
     paragraphs: [
-      "Take your first step into the world of LiDAR and geospatial analysis with the LiDAR360 Fast Track Workshop at MERCon 2026. Learn industry-standard workflows with practical demonstrations, real datasets, and interactive sessions led by field experts.",
+      "Take your first step into the world of LiDAR and geospatial analysis with the LiDAR360 Fast Track Workshop at IEEE MERCon 2026. Learn industry-standard workflows with practical demonstrations, real datasets, and interactive sessions led by field experts.",
       "Start your LiDAR journey with practical learning covering point cloud visualization, classification, terrain models, feature extraction, forestry analysis, and data export.",
     ],
     subtopics: [
@@ -57,7 +57,7 @@ const workshopsData: WorkshopDetails[] = [
   },
   {
     topic: "Power System Fault Analysis Using PSCAD: A Practical Introduction to Electromagnetic Transient Simulations",
-    date: "06.08.2026",
+    date: "To be announced",
     banner: <StaticImage src="../images/workshop3.jpeg" alt="Power System Fault Analysis Using PSCAD" className="w-full h-full object-cover" />,
     color: "bg-blue-500/20",
     detailsLink: "/workshop-pscad-details",
@@ -68,7 +68,7 @@ const workshopsData: WorkshopDetails[] = [
   },
   {
     topic: "Optimization for Complex Engineering Problems",
-    date: "12th August 2026",
+    date: "To be announced",
     banner: <StaticImage src="../images/workshops/workshop4.jpeg" alt="Optimization for Complex Engineering Problems" className="w-full h-full object-cover" />,
     color: "bg-purple-500/20",
     detailsLink: "/workshop-optimization-details",
@@ -79,7 +79,7 @@ const workshopsData: WorkshopDetails[] = [
   },
   {
     topic: "Communicating STEM Research Clearly: Academic Writing, Scientific Discourse and Presentation Skills",
-    date: "12th August 2026",
+    date: "To be announced",
     banner: <StaticImage src="../images/workshops/workshop5.jpeg" alt="Communicating STEM Research Clearly" className="w-full h-full object-cover" />,
     color: "bg-teal-500/20",
     detailsLink: "/workshop-stem-research-details",
@@ -90,7 +90,7 @@ const workshopsData: WorkshopDetails[] = [
   },
   {
     topic: "Visualize Your Science – Turning Research into Impactful Visual Narratives through Concepts, Literature, and Methodology",
-    date: "14th August 2026",
+    date: "To be announced",
     banner: <StaticImage src="../images/workshops/workshop6.jpeg" alt="Visualize Your Science" className="w-full h-full object-cover" />,
     color: "bg-indigo-500/20",
     detailsLink: "/workshop-visualize-science-details",
@@ -251,6 +251,6 @@ const WorkshopsPage = () => {
 export default WorkshopsPage;
 
 export const Head = createPageHead({
-  title: "Workshops - MERCon 2026",
-  description: "MERCon 2026 workshops and hands-on sessions led by experts.",
+  title: "Workshops - IEEE MERCon 2026",
+  description: "IEEE MERCon 2026 workshops and hands-on sessions led by experts.",
 });

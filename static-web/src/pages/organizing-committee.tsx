@@ -381,6 +381,6 @@ const OrganizingCommittee = () => {
 export default OrganizingCommittee;
 
 export const Head = createPageHead({
-  title: "Organizing Committee - MERCon 2026",
-  description: "MERCon 2026 organizing committee.",
+  title: "Organizing Committee - IEEE MERCon 2026",
+  description: "IEEE MERCon 2026 organizing committee.",
 });

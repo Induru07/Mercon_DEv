@@ -72,7 +72,7 @@ const WorkshopLidar360DetailsPage: React.FC = () => {
                 </h3>
                 <p className="text-gray-300 para leading-relaxed text-sm md:text-base mb-6">
                   Take your first step into the world of LiDAR and geospatial analysis with the LiDAR360 Fast Track
-                  Workshop at MERCon 2026.
+                  Workshop at IEEE MERCon 2026.
                 </p>
                 <p className="text-gray-300 para leading-relaxed text-sm md:text-base">
                   Learn industry-standard workflows with practical demonstrations, real datasets, and interactive
@@ -218,7 +218,7 @@ const WorkshopLidar360DetailsPage: React.FC = () => {
 export default WorkshopLidar360DetailsPage;
 
 export const Head = createPageHead({
-  title: "LiDAR360 Fast Track Workshop - MERCon 2026",
+  title: "LiDAR360 Fast Track Workshop - IEEE MERCon 2026",
   description:
-    "LiDAR360 Fast Track Workshop at MERCon 2026 — practical LiDAR and geospatial analysis with industry workflows, real datasets, and interactive sessions on 31st July 2026.",
+    "LiDAR360 Fast Track Workshop at IEEE MERCon 2026 — practical LiDAR and geospatial analysis with industry workflows, real datasets, and interactive sessions on 31st July 2026.",
 });

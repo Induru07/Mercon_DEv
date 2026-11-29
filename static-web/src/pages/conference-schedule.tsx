@@ -43,7 +43,7 @@ export default function ConferenceSchedulePage() {
           <iframe
             src={schedulePdf}
             className="w-full h-full border-none"
-            title="MERCon 2026 Schedule"
+            title="IEEE MERCon 2026 Schedule"
           />
         </div>
         
@@ -65,6 +65,6 @@ export default function ConferenceSchedulePage() {
 }
 
 export const Head = createPageHead({
-  title: "Conference Schedule - MERCon 2026",
-  description: "MERCon 2026 conference schedule and program details.",
+  title: "Conference Schedule - IEEE MERCon 2026",
+  description: "IEEE MERCon 2026 conference schedule and program details.",
 });

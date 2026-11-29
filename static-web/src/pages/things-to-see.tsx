@@ -533,7 +533,7 @@ const ThingsToSeePage = () => {
             <SectionHeader headerText="Things To See In Sri Lanka" textClass="text-white" />
             <p className="text-gray-400 text-lg max-w-4xl para mx-auto mt-4">
               Discover the stunning beauty, rich culture, and incredible wildlife of Sri Lanka during your visit for
-              MERCon 2026.
+              IEEE MERCon 2026.
             </p>
           </div>
 
@@ -552,7 +552,7 @@ const ThingsToSeePage = () => {
 export default ThingsToSeePage;
 
 export const Head = createPageHead({
-  title: "MERCon 2026 - Things to See in Sri Lanka",
+  title: "IEEE MERCon 2026 - Things to See in Sri Lanka",
   description:
-    "Things to see in Sri Lanka for MERCon 2026 visitors, including culture, nature, beaches, and national parks.",
+    "Things to see in Sri Lanka for IEEE MERCon 2026 visitors, including culture, nature, beaches, and national parks.",
 });

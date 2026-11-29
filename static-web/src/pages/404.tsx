@@ -91,7 +91,7 @@ const NotFoundPage = () => {
 export default NotFoundPage;
 
 export const Head = createPageHead({
-  title: "404 - MERCon 2026",
-  description: "The requested MERCon 2026 page could not be found.",
+  title: "404 - IEEE MERCon 2026",
+  description: "The requested IEEE MERCon 2026 page could not be found.",
   noIndex: true,
 });

@@ -211,7 +211,7 @@ const WorkshopPscadDetailsPage: React.FC = () => {
 export default WorkshopPscadDetailsPage;
 
 export const Head = createPageHead({
-  title: "Workshop Details - MERCon 2026",
+  title: "Workshop Details - IEEE MERCon 2026",
   description:
-    "Power System Fault Analysis Using PSCAD workshop details for MERCon 2026.",
+    "Power System Fault Analysis Using PSCAD workshop details for IEEE MERCon 2026.",
 });

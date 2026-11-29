@@ -258,7 +258,7 @@ export default function Header({ location }: { location?: any }) {
           <GatsbyLink to="/" className="shrink-0 relative z-50">
             <StaticImage
               src="../images/logo2027.png"
-              alt="MERCon 2027 Logo"
+              alt="IEEE MERCon 2027 Logo"
               className="w-40 md:w-52 text-md para h-auto object-contain"
               placeholder="none"
               loading="eager"
@@ -301,7 +301,7 @@ export default function Header({ location }: { location?: any }) {
             </ul>
 
             {/* Optional Footer in Mobile Menu */}
-            <div className="p-6 mt-4 text-center text-gray-500 text-xs border-t border-white/10">© MERCon 2026</div>
+            <div className="p-6 mt-4 text-center text-gray-500 text-xs border-t border-white/10">© IEEE MERCon 2026</div>
           </div>
         </div>
       </nav>

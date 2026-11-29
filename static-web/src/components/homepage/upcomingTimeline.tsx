@@ -12,8 +12,6 @@ interface TimelineEventWithParsed {
   isPast: boolean;
 }
 
-const crossedOutEventTitles = new Set(["Paper Submission Deadline"]);
-
 const UpcomingTimeline: React.FC = () => {
   const now = new Date();
 
@@ -127,11 +125,7 @@ const UpcomingTimeline: React.FC = () => {
                             </span>
                           )}
                           <h4
-                            className={`text-lg font-semibold ${isPastEvent ? "text-gray-400" : "text-white"} ${
-                              crossedOutEventTitles.has(event.title)
-                                ? "line-through decoration-red-400 decoration-2"
-                                : ""
-                            }`}
+                            className={`text-lg font-semibold ${isPastEvent ? "text-gray-400" : "text-white"}`}
                           >
                             {event.title}
                           </h4>

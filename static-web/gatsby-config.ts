@@ -3,7 +3,7 @@ import type { GatsbyConfig } from "gatsby";
 const config: GatsbyConfig = {
   pathPrefix: "/Mercon_DEv",
   siteMetadata: {
-    title: `Mercon 2027`,
+    title: `IEEE MERCon 2027`,
     siteUrl: `https://Induru07.github.io/Mercon_DEv`
   },
   // More easily incorporate content into your pages through automatic TypeScript type generation and better GraphQL IntelliSense.
