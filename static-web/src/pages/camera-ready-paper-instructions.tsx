@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import {
   ExternalLink,
   FileCheck2,
@@ -7,8 +7,6 @@ import {
   LifeBuoy,
   ShieldCheck,
   BadgeCheck,
-  Copy,
-  Check,
 } from "lucide-react";
 import SectionHeader from "../components/sectionHeader";
 import { createPageHead } from "../components/pageHead";
@@ -43,7 +41,7 @@ const preparationSteps = [
 
 const pdfExpressSteps = [
   'Log in to IEEE PDF eXpress as a first-time user and select "New Users - Click Here".',
-  "Enter the Conference ID 71835X, your email address, and a password.",
+  "Enter the IEEE MERCon Conference ID provided by the organizers, your email address, and a password.",
   "Follow the prompts until confirmation appears online and an email verification will be sent.",
   "If you have used IEEE PDF eXpress before, sign in with the same password used in prior conferences.",
   "Confirm all contact details are current and valid before you finalize the submission.",
@@ -55,18 +53,6 @@ const supportPoints = [
 ];
 
 export default function CameraReadyPaperInstructionsPage() {
-  const [conferenceIdCopied, setConferenceIdCopied] = useState(false);
-
-  const handleCopyConferenceId = async () => {
-    try {
-      await navigator.clipboard.writeText("71835X");
-      setConferenceIdCopied(true);
-      window.setTimeout(() => setConferenceIdCopied(false), 2000);
-    } catch {
-      setConferenceIdCopied(false);
-    }
-  };
-
   return (
     <div className="relative min-h-screen overflow-hidden px-4 py-16 sm:px-6 lg:px-8">
       <div
@@ -185,18 +171,7 @@ export default function CameraReadyPaperInstructionsPage() {
 
               <div className="mt-6 rounded-2xl border border-primary-500/20 bg-primary-500/10 p-5">
                 <p className="text-sm font-semibold uppercase tracking-[0.2em] text-primary-300">Conference ID</p>
-                <div className="mt-3 flex flex-wrap items-center gap-3">
-                  <p className="text-3xl font-bold text-white">71835X</p>
-                  <button
-                    type="button"
-                    onClick={handleCopyConferenceId}
-                    className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-gray-200 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary-500/30 hover:bg-white/10 hover:text-white"
-                    aria-label="Copy Conference ID"
-                  >
-                    {conferenceIdCopied ? <Check className="h-4 w-4 text-purple-300" /> : <Copy className="h-4 w-4" />}
-                    {conferenceIdCopied ? "Copied" : "Copy"}
-                  </button>
-                </div>
+                <p className="mt-3 text-lg font-bold text-white">To be announced</p>
               </div>
 
               <div className="mt-6 space-y-4">
