@@ -1,6 +1,7 @@
 import * as React from "react";
 import { StaticImage } from "gatsby-plugin-image";
 import { Link as GatsbyLink } from "gatsby";
+import { BrainCircuit, Database } from "lucide-react";
 
 const iconClass =
   "w-full h-full filter-[brightness(0)_invert(100%)]";
@@ -35,15 +36,12 @@ const tracks = [
     ),
   },
   {
-    title: "Data Science and Artificial Intelligence",
-    icon: (
-      <StaticImage
-        src="../../images/tracks/1y.png"
-        alt="Data Science and Artificial Intelligence"
-        objectFit="contain"
-        className={iconClass}
-      />
-    ),
+    title: "Data Science Engineering",
+    icon: <Database className="h-20 w-20 text-white" strokeWidth={1.5} />,
+  },
+  {
+    title: "Artificial Intelligence",
+    icon: <BrainCircuit className="h-20 w-20 text-white" strokeWidth={1.5} />,
   },
   {
     title: "Natural Language Processing",
@@ -128,17 +126,6 @@ const tracks = [
       <StaticImage
         src="../../images/tracks/9y.png"
         alt="Materials Science and Engineering"
-        objectFit="contain"
-        className={iconClass}
-      />
-    ),
-  },
-  {
-    title: "Construction Engineering and Risk Management",
-    icon: (
-      <StaticImage
-        src="../../images/tracks/4y.png"
-        alt="Construction Engineering and Risk Management"
         objectFit="contain"
         className={iconClass}
       />

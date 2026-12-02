@@ -1,12 +1,12 @@
 import React from "react";
-import { Linkedin, Globe, MapPin } from "lucide-react";
+import { Linkedin, Globe, MapPin, UserRound } from "lucide-react";
 
 export interface Speaker {
   name: string;
   university?: string;
   topic?: string;
   bio?: string;
-  image: React.ReactNode; // Using ReactNode to handle StaticImage
+  image?: React.ReactNode;
   links?: {
     linkedin?: string;
     website?: string;
@@ -16,21 +16,21 @@ export interface Speaker {
 const SpeakerCard: React.FC<{ speaker: Speaker }> = ({ speaker }) => {
   return (
     <div className="group relative para flex flex-col items-center">
-      {/* 1. Image Wrapper with "Curved Sector" Background */}
       <div className="relative w-64 h-64 mb-8">
-        {/* The Decorative Curved Sector (Behind) */}
-        {/* This creates the yellow organic shape offset behind the image */}
         <div className="absolute top-4 -right-4 w-full h-full bg-primary-500/20 rounded-tl-[80px] rounded-br-[80px] rounded-tr-xl rounded-bl-xl transform rotate-6 transition-transform duration-500 group-hover:rotate-12 group-hover:scale-105 z-0" />
-
-        {/* A second darker accent shape for depth */}
         <div className="absolute -bottom-2 -left-2 w-2/3 h-2/3 border-2 border-primary-500/30 rounded-full -z-10" />
-
-        {/* The Actual Image Container */}
         <div className="relative w-full h-full overflow-hidden rounded-tl-[60px] rounded-br-[60px] rounded-tr-2xl rounded-bl-2xl shadow-xl z-10 bg-gray-200">
-          {/* Image Hover Zoom Effect */}
-          <div className="w-full h-full transition-transform duration-700 group-hover:scale-110">{speaker.image}</div>
-
-          {/* Overlay for social icons on hover */}
+          <div className="w-full h-full transition-transform duration-700 group-hover:scale-110">
+            {speaker.image ?? (
+              <div
+                role="img"
+                aria-label={`Portrait not available for ${speaker.name}`}
+                className="flex h-full w-full items-center justify-center bg-gray-800 text-gray-500"
+              >
+                <UserRound size={112} strokeWidth={1} aria-hidden="true" />
+              </div>
+            )}
+          </div>
           {speaker.links && (
             <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4 backdrop-blur-[2px]">
               {speaker.links.linkedin && (
@@ -53,7 +53,6 @@ const SpeakerCard: React.FC<{ speaker: Speaker }> = ({ speaker }) => {
           )}
         </div>
       </div>
-
       {/* 2. Content Info */}
       <div className="text-center px-4 max-w-sm">
         <h3 className="text-xl font-bold text-white my-4 para transition-colors">

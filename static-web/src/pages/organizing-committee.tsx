@@ -20,15 +20,7 @@ const speakerLevels: SpeakerLevel[] = [
     rank: 1,
     speakers: [
       {
-        name: "Prof. Lidula N. Widanagama Arachchige",
-        image: (
-          <StaticImage
-            src="../images/committee/Prof.Lidula.N.Widanagama.Arachchige.png"
-            alt="Prof. Lidula N. Widanagama Arachchige"
-            className="w-full h-full"
-            objectFit="contain"
-          />
-        ),
+        name: "Prof. Ranga Rodrigo",
       },
     ],
   },
@@ -37,15 +29,7 @@ const speakerLevels: SpeakerLevel[] = [
     rank: 2,
     speakers: [
       {
-        name: "Dr. Chamira Edussooriya ",
-        image: (
-          <StaticImage
-            src="../images/committee/Dr.Chamira.Edussooriya.png"
-            alt="Dr. Chamira Edussooriya "
-            className="w-full h-full"
-            objectFit="contain"
-          />
-        ),
+        name: "Dr. Kasun Hemachandra",
       },
     ],
   },
@@ -155,11 +139,11 @@ const speakerLevels: SpeakerLevel[] = [
     rank: 6,
     speakers: [
       {
-        name: "Dr. Akila Wijethunge",
+        name: "Dr. Chamira Edussooriya",
         image: (
           <StaticImage
-            src="../images/committee/Dr.Akila.Wijethunge.png"
-            alt="Dr. Akila Wijethunge"
+            src="../images/committee/Dr.Chamira.Edussooriya.png"
+            alt="Dr. Chamira Edussooriya"
             className="w-full h-full"
             objectFit="cover"
           />
@@ -193,7 +177,7 @@ const speakerLevels: SpeakerLevel[] = [
             objectFit="cover"
           />
         ),
-        university: "IEEE Sri Lanka Section Representative"
+        university: "IEEE Sri Lanka Section Treasurer"
       },
     ],
   },
@@ -247,17 +231,6 @@ const speakerLevels: SpeakerLevel[] = [
     rank: 11,
     speakers: [
       {
-        name: "Dr. Jayamali De Silva",
-        image: (
-          <StaticImage
-            src="../images/committee/Dr.Jayamali.De.Silva.png"
-            alt="Dr. Jayamali De Silva"
-            className="w-full h-full"
-            objectFit="cover"
-          />
-        ),
-      },
-      {
         name: "Dr. Sunimal Rathnayake",
         image: (
           <StaticImage
@@ -303,15 +276,16 @@ const speakerLevels: SpeakerLevel[] = [
     rank: 13,
     speakers: [
       {
-        name: "Prof. Sanath Jayawardena",
-        image: (
-          <StaticImage
-            src="../images/committee/Prof.Sanath.Jayawardena.png"
-            alt="Prof. Sanath Jayawardena"
-            className="w-full h-full"
-            objectFit="cover"
-          />
-        ),
+        name: "Prof. JR Gamage",
+      },
+    ],
+  },
+  {
+    levelName: "Awards Co-Chair",
+    rank: 13,
+    speakers: [
+      {
+        name: "Dr. Gayan Aravinda",
       },
     ],
   },
@@ -337,15 +311,7 @@ const speakerLevels: SpeakerLevel[] = [
     rank: 14,
     speakers: [
       {
-        name: "Mr. Vihanga Nimsara",
-        image: (
-          <StaticImage
-            src="../images/committee/Mr.Vihanga.Nimsara.png"
-            alt="Mr. Vihanga Nimsara"
-            className="w-full h-full"
-            objectFit="cover"
-          />
-        ),
+        name: "Mr. Induru Adeesha",
       },
     ],
   },
