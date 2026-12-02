@@ -350,7 +350,7 @@ const RegistrationPage = () => {
       </section>
 
       {/* ===== EARLY BIRD REGISTRATION CLOSING IMAGE ===== */}
-      <section className="w-full pb-20 px-6">
+      <section className="hidden w-full pb-20 px-6">
         <div className="max-w-4xl mx-auto flex justify-center">
           <div className="rounded-2xl overflow-hidden border border-white/10 shadow-[0_0_15px_rgba(255,255,255,0.05)]">
             <StaticImage
